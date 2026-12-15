@@ -1,0 +1,12 @@
+#root {
+  min-height: 100dvh;
+}
+
+.recharts-wrapper,
+.recharts-surface {
+  outline: none;
+}
+
+.recharts-default-tooltip {
+  font-size: 12px !important;
+}

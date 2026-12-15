@@ -1,0 +1,23 @@
+﻿# 私有配置与个人数据
+server/local-config.properties
+.env
+.env.*
+原始数据/
+干净数据/
+工作文件/
+
+# 前端依赖与构建产物
+app/node_modules/
+app/dist/
+app/*.tsbuildinfo
+
+# 后端构建产物
+server/target/
+server/.mvn/home/
+
+# 日志、IDE 与系统文件
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
